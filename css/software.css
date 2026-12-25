@@ -65,8 +65,6 @@
     margin: 30px 0 0;
 }
 
-/* The screenshot is cropped to the window edge, so the macOS corners and shadow are recreated here.
-   Radius is a percentage (24px of 902x276) so the corners stay proportional as the image scales. */
 .software-screenshot img {
     width: 100%;
     height: auto;
